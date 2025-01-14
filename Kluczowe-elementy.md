@@ -13,4 +13,6 @@ W celu zwiększenia modularności, testowalności i łatwości rozbudowy projekt
 
 # Kontrolery wraz z ich endpointami
 1. AuthController
-   * Register
+   * **POST** `api/auth/register` - Tworzy nowe konto użytkownika i zapisuje dane w bazie danych na podstawie przesłanego obiektu **RegisterDTO**.
+   * **POST** `api/auth/login` - Generuje token JWT na podstawie danych logowania przesłanych w obiekcie **LoginDTO**.
+   * **GET** `api/auth/refresh-token` - Odświeża istniejący token JWT i zwraca nowy, jeśli proces przebiegnie pomyślnie.
