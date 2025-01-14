@@ -39,6 +39,9 @@ W celu zwiększenia modularności, testowalności i łatwości rozbudowy projekt
    * **GET** `api/thread/search` - Wyszukuje wątki na podstawie podanego słowa kluczowego z obsługą paginacji.
    * **GET** `api/thread/threads/{threadId}/images/{filePath}` - Pobiera obraz powiązany z określonym wątkiem na podstawie jego identyfikatora i ścieżki pliku.
 4. AdminController
-   * **POST** `api/auth/register` - Tworzy nowe konto użytkownika i zapisuje dane w bazie danych na podstawie przesłanego obiektu **RegisterDTO**.
-   * **POST** `api/auth/login` - Generuje token JWT na podstawie danych logowania przesłanych w obiekcie **LoginDTO**.
-   * **GET** `api/auth/refresh-token` - Odświeża istniejący token JWT i zwraca nowy, jeśli proces przebiegnie pomyślnie.
+   * **POST** `api/admin/ban-user/{userId}` - Nakłada ban na użytkownika na podstawie jego identyfikatora i danych przesłanych w obiekcie **BanUserDTO**.
+   * **PATCH** `api/admin/unban-user/{userId}` - Ręcznie usuwa bana z użytkownika na podstawie jego identyfikatora.
+   * **GET** `api/admin/banned-users` - Pobiera listę maksymalnie 20 zbanowanych użytkowników z bazy danych z obsługą paginacji.
+   * **POST** `api/admin/report-user/{userId}` - Tworzy raport dotyczący użytkownika na podstawie jego identyfikatora i podanego powodu.
+   * **DELETE** `api/admin/delete-report/{reportId}` - Ręcznie usuwa zgłoszenie z bazy danych na podstawie identyfikatora raportu.
+   * **GET** `api/admin/reported-users` - Pobiera listę maksymalnie 20 zgłoszonych użytkowników z bazy danych z obsługą paginacji.
