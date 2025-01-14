@@ -1,4 +1,4 @@
-# Wstęp
+# Serwer forum internetowego
 
 Projekt to serwer oparty na nowoczesnym frameworku ASP.NET Core, stworzony z myślą o elastycznym i wydajnym dostarczaniu funkcjonalności za pomocą REST API. Głównym celem aplikacji jest umożliwienie realizacji operacji CRUD (Create, Read, Update, Delete), które stanowią podstawę zarządzania danymi w wielu scenariuszach biznesowych.
 
