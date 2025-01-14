@@ -16,3 +16,19 @@ W celu zwiększenia modularności, testowalności i łatwości rozbudowy projekt
    * **POST** `api/auth/register` - Tworzy nowe konto użytkownika i zapisuje dane w bazie danych na podstawie przesłanego obiektu **RegisterDTO**.
    * **POST** `api/auth/login` - Generuje token JWT na podstawie danych logowania przesłanych w obiekcie **LoginDTO**.
    * **GET** `api/auth/refresh-token` - Odświeża istniejący token JWT i zwraca nowy, jeśli proces przebiegnie pomyślnie.
+2. UserController
+   * **PATCH** `api/user/update-nickname/{id}` - Aktualizuje pseudonim zalogowanego użytkownika na podstawie przesłanego obiektu **UpdateNicknameDTO** i identyfikatora użytkownika.
+   * **PATCH** `api/user/update-email/{id}` - Aktualizuje adres e-mail zalogowanego użytkownika na podstawie przesłanego obiektu **UpdateEMailDTO** i identyfikatora użytkownika.
+   * **PATCH** `api/user/update-password/{id}` - Zmienia hasło zalogowanego użytkownika na podstawie przesłanego obiektu **UpdatePasswordDTO** i identyfikatora użytkownika.
+   * **PATCH** `api/user/update-pfp/{id}` - Dodaje lub aktualizuje zdjęcie profilowe zalogowanego użytkownika na podstawie przesłanego pliku i identyfikatora użytkownika.
+   * **DELETE** `api/user/delete-pfp/{id}` - Usuwa zdjęcie profilowe zalogowanego użytkownika na podstawie identyfikatora użytkownika.
+   * **GET** `api/user/{id}` - Pobiera dane określonego użytkownika w formacie **GetUserDTO** na podstawie identyfikatora użytkownika.
+   * **GET** `api/user/{id}/profile-picture` - Pobiera zdjęcie profilowe określonego użytkownika na podstawie jego identyfikatora, zwracając plik lub brak danych.
+3. ThreadController
+   * **POST** `api/auth/register` - Tworzy nowe konto użytkownika i zapisuje dane w bazie danych na podstawie przesłanego obiektu **RegisterDTO**.
+   * **POST** `api/auth/login` - Generuje token JWT na podstawie danych logowania przesłanych w obiekcie **LoginDTO**.
+   * **GET** `api/auth/refresh-token` - Odświeża istniejący token JWT i zwraca nowy, jeśli proces przebiegnie pomyślnie.
+4. AdminController
+   * **POST** `api/auth/register` - Tworzy nowe konto użytkownika i zapisuje dane w bazie danych na podstawie przesłanego obiektu **RegisterDTO**.
+   * **POST** `api/auth/login` - Generuje token JWT na podstawie danych logowania przesłanych w obiekcie **LoginDTO**.
+   * **GET** `api/auth/refresh-token` - Odświeża istniejący token JWT i zwraca nowy, jeśli proces przebiegnie pomyślnie.
