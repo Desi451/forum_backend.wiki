@@ -10,3 +10,7 @@ W celu zwiększenia modularności, testowalności i łatwości rozbudowy projekt
 * Uproszczenie zarządzania zależnościami między komponentami,
 * Łatwą wymianę lub rozbudowę serwisów bez potrzeby ingerencji w kod kontrolerów,
 * Wsparcie dla jednostkowego testowania poszczególnych modułów aplikacji.
+
+# Kontrolery wraz z ich endpointami
+> AuthController
+> Test
