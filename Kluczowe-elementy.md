@@ -25,9 +25,19 @@ W celu zwiększenia modularności, testowalności i łatwości rozbudowy projekt
    * **GET** `api/user/{id}` - Pobiera dane określonego użytkownika w formacie **GetUserDTO** na podstawie identyfikatora użytkownika.
    * **GET** `api/user/{id}/profile-picture` - Pobiera zdjęcie profilowe określonego użytkownika na podstawie jego identyfikatora, zwracając plik lub brak danych.
 3. ThreadController
-   * **POST** `api/auth/register` - Tworzy nowe konto użytkownika i zapisuje dane w bazie danych na podstawie przesłanego obiektu **RegisterDTO**.
-   * **POST** `api/auth/login` - Generuje token JWT na podstawie danych logowania przesłanych w obiekcie **LoginDTO**.
-   * **GET** `api/auth/refresh-token` - Odświeża istniejący token JWT i zwraca nowy, jeśli proces przebiegnie pomyślnie.
+   * **POST** `api/thread/create-thread` - Tworzy nowy wątek na podstawie przesłanego obiektu **CreateThreadDTO** i zapisuje go w bazie danych.
+   * **PATCH** `api/thread/edit-thread/{threadId}` - Edytuje istniejący wątek na podstawie jego identyfikatora i przesłanego obiektu **EditThreadDTO**.
+   * **POST** `api/thread/create-subthread/{parentThreadId}` - Tworzy podwątek powiązany z istniejącym wątkiem nadrzędnym, korzystając z obiektu **CreateSubthreadDTO**.
+   * **PATCH ** `api/thread/delete-thread/{threadId}` - Usuwa wątek na podstawie jego identyfikatora.
+   * **POST** `api/thread/like-dislike/{threadId}` - Zarządza polubieniami lub negatywnymi ocenami dla wskazanego wątku w zależności od przesłanej wartości (1 -> like, -1 -> dislike).
+   * **POST** `api/thread/subscribe/{threadId}` - Zarządza subskrypcją wskazanego wątku dla zalogowanego użytkownika.
+   * **GET** `api/thread/threads` - Pobiera listę wątków z bazy danych, obsługując paginację poprzez numer strony i rozmiar strony.
+   * **GET** `api/thread/user-threads/{userId}` - Pobiera listę wątków utworzonych przez określonego użytkownika z obsługą paginacji.
+   * **GET** `api/thread/most-disliked-threads` - Pobiera listę najbardziej nielubianych wątków z bazy danych z obsługą paginacji.
+   * **GET** `api/thread/subscriptions` - Pobiera maksymalnie 15 zasubskrybowanych wątków z bazy danych dla zalogowanego użytkownika z opcją paginacji.
+   * **GET** `api/thread/thread/{id}` - Pobiera główny wątek wraz z jego podwątkami na podstawie identyfikatora.
+   * **GET** `api/thread/search` - Wyszukuje wątki na podstawie podanego słowa kluczowego z obsługą paginacji.
+   * **GET** `api/thread/threads/{threadId}/images/{filePath}` - Pobiera obraz powiązany z określonym wątkiem na podstawie jego identyfikatora i ścieżki pliku.
 4. AdminController
    * **POST** `api/auth/register` - Tworzy nowe konto użytkownika i zapisuje dane w bazie danych na podstawie przesłanego obiektu **RegisterDTO**.
    * **POST** `api/auth/login` - Generuje token JWT na podstawie danych logowania przesłanych w obiekcie **LoginDTO**.
