@@ -4,14 +4,14 @@ Projekt to serwer oparty na nowoczesnym frameworku ASP.NET Core, stworzony z my�
 
 Dzięki wykorzystaniu ASP.NET Core, serwer charakteryzuje się:
 
-* Wysoką wydajnością – idealną dla obsługi dużej liczby żądań w środowiskach produkcyjnych.
-* Przenośnością – możliwość uruchamiania na różnych platformach, w tym Windows, macOS i Linux.
-* Nowoczesną architekturą – wspierającą wzorce projektowe i modularność kodu, co ułatwia jego rozwój i utrzymanie.
+* **Wysoką wydajnością** – idealną dla obsługi dużej liczby żądań w środowiskach produkcyjnych.
+* **Przenośnością** – możliwość uruchamiania na różnych platformach, w tym Windows, macOS i Linux.
+* **Nowoczesną architekturą** – wspierającą wzorce projektowe i modularność kodu, co ułatwia jego rozwój i utrzymanie.
 
 Do przechowywania danych projekt wykorzystuje Microsoft SQL Server, co zapewnia:
 
-* Bezpieczeństwo danych – dzięki wbudowanym funkcjom zarządzania integralnością i kopiami zapasowymi.
-* Wysoką skalowalność – umożliwiającą pracę z dużymi zbiorami danych oraz obsługę rosnącej liczby użytkowników.
-* Integrację z ekosystemem Microsoft – usprawniającą procesy migracji, monitorowania oraz zarządzania danymi.
+* **Bezpieczeństwo danych** – dzięki wbudowanym funkcjom zarządzania integralnością i kopiami zapasowymi.
+* **Wysoką skalowalność** – umożliwiającą pracę z dużymi zbiorami danych oraz obsługę rosnącej liczby użytkowników.
+* **Integrację z ekosystemem Microsoft** – usprawniającą procesy migracji, monitorowania oraz zarządzania danymi.
 
 Serwer może być stosowany jako backend dla aplikacji webowych.
