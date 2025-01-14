@@ -12,5 +12,5 @@ W celu zwiększenia modularności, testowalności i łatwości rozbudowy projekt
 * Wsparcie dla jednostkowego testowania poszczególnych modułów aplikacji.
 
 # Kontrolery wraz z ich endpointami
-> AuthController
-> Test
+1. AuthController
+   * Register
