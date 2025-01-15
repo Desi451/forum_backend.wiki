@@ -28,7 +28,7 @@
    * **POST** `api/thread/create-thread` - Tworzy nowy wątek na podstawie przesłanego obiektu **CreateThreadDTO** i zapisuje go w bazie danych.
    * **PATCH** `api/thread/edit-thread/{threadId}` - Edytuje istniejący wątek na podstawie jego identyfikatora i przesłanego obiektu **EditThreadDTO**.
    * **POST** `api/thread/create-subthread/{parentThreadId}` - Tworzy podwątek powiązany z istniejącym wątkiem nadrzędnym, korzystając z obiektu **CreateSubthreadDTO**.
-   * **PATCH ** `api/thread/delete-thread/{threadId}` - Usuwa wątek na podstawie jego identyfikatora.
+   * **PATCH** `api/thread/delete-thread/{threadId}` - Usuwa wątek na podstawie jego identyfikatora.
    * **POST** `api/thread/like-dislike/{threadId}` - Zarządza polubieniami lub negatywnymi ocenami dla wskazanego wątku w zależności od przesłanej wartości (1 -> like, -1 -> dislike).
    * **POST** `api/thread/subscribe/{threadId}` - Zarządza subskrypcją wskazanego wątku dla zalogowanego użytkownika.
    * **GET** `api/thread/threads` - Pobiera listę wątków z bazy danych, obsługując paginację poprzez numer strony i rozmiar strony.
