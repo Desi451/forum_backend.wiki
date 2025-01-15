@@ -1,11 +1,11 @@
 # Opis
-Kluczowym elementem projektu są kontrolery, które pełnią rolę interfejsu komunikacyjnego pomiędzy klientem a serwerem. Odpowiadają one za obsługę żądań przychodzących od strony klienta oraz zwracanie odpowiedzi w zrozumiałej i spójnej formie. Odpowiedzi te mogą przyjmować różne postacie, takie jak:
+<div align="justify">Kluczowym elementem projektu są kontrolery, które pełnią rolę interfejsu komunikacyjnego pomiędzy klientem a serwerem. Odpowiadają one za obsługę żądań przychodzących od strony klienta oraz zwracanie odpowiedzi w zrozumiałej i spójnej formie. Odpowiedzi te mogą przyjmować różne postacie, takie jak:</div>
 
 * Informacja o powodzeniu lub niepowodzeniu operacji,
 * Zwrócenie odpowiednich danych w formie DTO (Data Transfer Object), zgodnych z ustalonymi kontraktami API.
 * Każdy kontroler opiera się na dedykowanym serwisie, który odpowiada za realizację logiki biznesowej projektu. Serwisy te są odpowiedzialne za przetwarzanie danych oraz operacje na bazie danych, co pozwala na wyraźne rozdzielenie warstw logiki biznesowej i prezentacji.
 
-W celu zwiększenia modularności, testowalności i łatwości rozbudowy projektu, zastosowano wzorzec projektowy Dependency Injection (DI). Wstrzykiwanie zależności umożliwia:
+<div align="justify">W celu zwiększenia modularności, testowalności i łatwości rozbudowy projektu, zastosowano wzorzec projektowy Dependency Injection (DI). Wstrzykiwanie zależności umożliwia:</div>
 
 * Uproszczenie zarządzania zależnościami między komponentami,
 * Łatwą wymianę lub rozbudowę serwisów bez potrzeby ingerencji w kod kontrolerów,
