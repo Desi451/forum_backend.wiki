@@ -1,17 +1,16 @@
-W celu zainstalowania backendu projektu skorzystaj z poniższej komendy w celu sklonowania projektu lub wykorzystaj w tym celu aktualnie używane przez Ciebie środowisko:
+Aby zainstalować backend projektu, możesz sklonować repozytorium za pomocą poniższej komendy lub skorzystać z narzędzi dostępnych w używanym przez Ciebie środowisku:
 ```
 $ git clone https://github.com/Desi451/forum_backend.git
 ```
 
-Następnie w <b>Package Manager Console</b>, w środowisku <b>Microsoft Visual studio</b> należy wprowadzić poniższe komendy,
-utworzenie migracji:
+Następnie w <b>Package Manager Console</b> w środowisku <b>Microsoft Visual Studio</b> należy wykonać poniższe polecenia, aby utworzyć migracje:
 ```
 Add-Migration InitialCreate
 ```
 
-oraz utworzenie bazy danych, bądź jej zaktualizowanie:
+Aby utworzyć bazę danych lub zaktualizować jej strukturę, należy wprowadzić następujące polecenia:
 ```
 Update-Database
 ```
 
-W przypadku korzystania z innego środowiska lub jakich kolwiek problemów zaleca się skorzystania z oficjalnej dokumentacji: [Migrations Overview](https://learn.microsoft.com/en-us/ef/core/managing-schemas/migrations/?tabs=vs)
+W przypadku korzystania z innego środowiska lub napotkania jakichkolwiek problemów, zaleca się zapoznanie z oficjalną dokumentacją: [Migrations Overview](https://learn.microsoft.com/en-us/ef/core/managing-schemas/migrations/?tabs=vs)
